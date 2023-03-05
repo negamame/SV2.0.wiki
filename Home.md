@@ -1,8 +1,8 @@
 # 目次
-- [各部名称](https://github.com/negamame/SV2.0/wiki#各部名称)
-- [使い方](https://github.com/negamame/SV2.0/wiki#使い方)
-- [注意事項](https://github.com/negamame/SV2.0/wiki#注意事項)
-- [自動化機能](https://github.com/negamame/SV2.0/wiki#自動化機能)
+- [各部名称](https://github.com/negamame/SV2.1/wiki#各部名称)
+- [使い方](https://github.com/negamame/SV2.1/wiki#使い方)
+- [注意事項](https://github.com/negamame/SV2.1/wiki#注意事項)
+- [自動化機能](https://github.com/negamame/SV2.1/wiki#自動化機能)
 - [[お問い合わせ]]
 # 各部名称
 
@@ -56,7 +56,7 @@ TVモードで使用する場合は、ドック横のUSB端子に接続してく
 5. 使いたい機能の説明通りに、自動化装置のボタンを押します。
 
 6. 装置が正常に接続されていれば、自動で作業を始めます。  
-上手く動かない場合は、[動かない場合](https://github.com/negamame/SV2.0/wiki#動かない場合)を参考にやり直してください。
+上手く動かない場合は、[動かない場合](https://github.com/negamame/SV2.1/wiki#動かない場合)を参考にやり直してください。
 
 7. 途中で動作を止めたい場合は、ボタンを1秒以上長押ししてください。  
 8秒後に装置が再起動します。
